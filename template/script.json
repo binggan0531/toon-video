@@ -1,0 +1,7 @@
+{
+  "maxSeconds": 480,
+  "scenes": [
+    { "name": "demo", "lines": ["這是範例影片，先看走路和跑步。", "再看手上的道具，會跟著手一起動。", "最後是揮棒，球會真的被打出去。"] },
+    { "name": "credits", "lines": [], "holdSeconds": 3 }
+  ]
+}
