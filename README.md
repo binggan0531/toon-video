@@ -25,3 +25,7 @@ git clone https://github.com/binggan0531/toon-video.git ~/.claude/skills/toon-vi
 - 本 skill：MIT 授權。
 - Remotion：個人、3 人以下公司和非營利組織免費，其他公司要買授權，見 https://www.remotion.dev/docs/license 。
 - 旁白：可以自己錄音，或用語音合成服務，費用和出處標示依該服務的規定。
+
+## 聯絡
+- 問題回報、功能建議：請開 [issue](https://github.com/binggan0531/toon-video/issues)。
+- 合作或授權洽詢（Business inquiries）：forai20001225@gmail.com
